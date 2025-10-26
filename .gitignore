@@ -1,0 +1,21 @@
+# macOS build artifacts
+build/
+DerivedData/
+
+# Xcode user data
+xcuserdata/
+*.xcuserstate
+*.xcworkspace
+
+# Swift Package Manager
+.swiftpm/
+.build/
+Package.resolved
+
+# Local binaries and frameworks
+Frameworks/
+Libraries/
+
+# OS-generated files
+.DS_Store
+.AppleDouble
